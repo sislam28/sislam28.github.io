@@ -42,14 +42,11 @@ Inverse Problems.*
 
 ---
 
-## Tensor-Based Full Waveform Inversion and Uncertainty Quantification
+## Tensor-Based Inverse Problems and Uncertainty Quantification
 
 *Ongoing research*
 
-This project extends the TROM framework to full waveform
-inversion, focusing on efficient numerical modeling,
-tensor-based approximation, and nonlinear inversion.
-
-We are also incorporating Bayesian inversion into the
-deterministic framework to quantify uncertainty in the
-recovered parameters.
+This project focuses on extending tensor-based reduced-order
+modeling to wave propagation and inverse problems, with an
+emphasis on efficient computational methods for deterministic
+and Bayesian inversion.
