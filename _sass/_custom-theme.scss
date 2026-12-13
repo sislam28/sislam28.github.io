@@ -1,0 +1,9 @@
+:root {
+  --global-theme-color: #2563A0;
+  --global-hover-color: #2563A0;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #7CB4E8;
+  --global-hover-color: #7CB4E8;
+}
