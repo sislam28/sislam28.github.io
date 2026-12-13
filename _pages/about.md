@@ -3,11 +3,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student in Mathematics | University of Houston
+subtitle: "Ph.D. Student in Mathematics | University of Houston"
 
 profile:
   align: right
-  image:
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>Department of Mathematics</p>
@@ -24,7 +24,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a Ph.D. student in Mathematics at the University of Houston, working under the supervision of Professor Maxim Olshanskii. I am also an Assistant Professor in the Department of Mathematics at Jahangirnagar University, Bangladesh, currently on study leave.
+I am a Ph.D. student in Mathematics at the [University of Houston](https://www.uh.edu/), working under the supervision of Professor Maxim Olshanskii. I am also an Assistant Professor in the Department of Mathematics at Jahangirnagar University, Bangladesh, currently on study leave.
 
 My research focuses on developing efficient computational methods for inverse problems governed by parameter-dependent dynamical systems. I am particularly interested in tensor-based reduced-order modeling, nonlinear optimization, and uncertainty quantification.
 
