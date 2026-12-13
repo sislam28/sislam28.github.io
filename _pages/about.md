@@ -8,7 +8,7 @@ profile:
   image: sahidul.jpg
   image_circular: false
 selected_papers: false
-social: false
+social: true
 ---
 
 I am a Ph.D. student in Mathematics at the University of Houston, working under the supervision of Professor Maxim Olshanskii.
