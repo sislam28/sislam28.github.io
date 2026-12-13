@@ -1,16 +1,10 @@
 ---
-layout: page
+layout: default
 title: CV
 permalink: /cv/
 nav: true
 nav_order: 4
+redirect: /assets/pdf/Sahidul_Islam_CV.pdf
 ---
 
-[Download Curriculum Vitae (PDF)](/assets/pdf/Sahidul_Islam_CV.pdf)
-
-<iframe
-  src="/assets/pdf/Sahidul_Islam_CV.pdf"
-  width="100%"
-  height="1000px"
-  style="border: none;">
-</iframe>
+[View or download my Curriculum Vitae](/assets/pdf/Sahidul_Islam_CV.pdf)
