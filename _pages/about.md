@@ -3,6 +3,13 @@ layout: about
 title: about
 permalink: /
 subtitle: "Ph.D. Student in Mathematics | University of Houston"
+profile:
+  align: right
+  image: sahidul.jpg
+  image_circular: false
+  more_info: >
+    <p>Department of Mathematics</p>
+    <p>University of Houston</p>
 selected_papers: false
 social: false
 ---
