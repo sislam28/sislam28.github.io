@@ -2,64 +2,54 @@
 layout: page
 title: Research
 permalink: /projects/
-description: A growing collection of your cool projects.
 nav: true
 nav_order: 1
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+My research focuses on developing efficient numerical methods for
+deterministic and Bayesian inverse problems governed by
+parameter-dependent dynamical systems.
 
-{% else %}
+## Tensor-Based Reduced-Order Modeling for Optimization-Based Inverse Problems
 
-<!-- Display projects without categories -->
+We develop a tensor reduced-order modeling (TROM) framework
+for optimization-based inverse problems. The framework
+approximates the parameter-to-observation map in tensor-train
+(TT) format using TT-SVD and TT-Cross algorithms.
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+The main contributions of this research include:
 
-  <!-- Generate cards for each project -->
+- Reduced-coordinate Gauss–Newton methods without forming
+  the full observation-space Jacobian.
+- Tensor-based optimization for approximate parameter
+  recovery and data-informed initialization.
+- Theoretical error-to-inversion analysis relating surrogate
+  approximation errors to parameter recovery errors.
+- Numerical investigation of computational efficiency,
+  accuracy, and robustness.
 
-{% if page.horizontal %}
+The methodology is demonstrated through inverse heat-transfer
+and FitzHugh–Nagumo parameter-estimation problems.
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+**Related publication:**
+
+S. Islam, A. Mang, and M. Olshanskii (2026).
+*Tensor-Based Reduced-Order Modeling for Optimization-Based
+Inverse Problems.*
+
+[arXiv](https://arxiv.org/abs/2607.12613) |
+[PDF](https://arxiv.org/pdf/2607.12613)
+
+---
+
+## Tensor-Based Full Waveform Inversion and Uncertainty Quantification
+
+*Ongoing research*
+
+This project extends the TROM framework to full waveform
+inversion, focusing on efficient numerical modeling,
+tensor-based approximation, and nonlinear inversion.
+
+We are also incorporating Bayesian inversion into the
+deterministic framework to quantify uncertainty in the
+recovered parameters.
