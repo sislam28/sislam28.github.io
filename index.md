@@ -3,15 +3,34 @@
 layout: about
 title: about
 permalink: /
-subtitle: University of Houston
+subtitle: Ph.D. Student in Mathematics | University of Houston
+
 selected_papers: false
 social: false
+
 announcements:
   enabled: false
+
 latest_posts:
   enabled: false
 ---
 
-I am Sahidul Islam, a Ph.D. student in Mathematics at the University of Houston, working under the supervision of Professor Maxim Olshanskii.
+I am a Ph.D. student in Mathematics at the [University of Houston](https://www.uh.edu/), working under the supervision of Professor Maxim Olshanskii. I am also an Assistant Professor in the Department of Mathematics at Jahangirnagar University, Bangladesh, currently on study leave.
 
-My research focuses on numerical analysis, scientific computing, and tensor-based reduced-order modeling for deterministic and Bayesian inverse problems.
+My research focuses on developing efficient computational methods for inverse problems governed by parameter-dependent dynamical systems.
+
+## Research Interests
+
+Numerical analysis and scientific computing, nonlinear optimization, deterministic and Bayesian inverse problems, tensor-based reduced-order modeling, and uncertainty quantification.
+
+## Current Research
+
+My doctoral research focuses on the development of tensor reduced-order modeling (TROM) frameworks for optimization-based inverse problems. Currently, I am extending this methodology to full waveform inversion and Bayesian uncertainty quantification.
+
+## Selected Preprint
+
+**Tensor-Based Reduced-Order Modeling for Optimization-Based Inverse Problems**
+
+Sahidul Islam, Andreas Mang, and Maxim Olshanskii (2026).
+
+[arXiv](https://arxiv.org/abs/2607.12613) | [PDF](https://arxiv.org/pdf/2607.12613)
