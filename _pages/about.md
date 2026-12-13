@@ -1,6 +1,6 @@
 ---
 layout: about
-title: About
+title: about
 permalink: /
 subtitle: "Ph.D. Student in Mathematics | University of Houston"
 profile:
