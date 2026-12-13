@@ -1,34 +1,49 @@
+
 ---
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Ph.D. Student in Mathematics | University of Houston
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image:
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Department of Mathematics</p>
+    <p>University of Houston</p>
+    <p>Houston, Texas, USA</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: false
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Ph.D. student in Mathematics at the University of Houston, working under the supervision of Professor Maxim Olshanskii. I am also an Assistant Professor in the Department of Mathematics at Jahangirnagar University, Bangladesh, currently on study leave.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research focuses on developing efficient computational methods for inverse problems governed by parameter-dependent dynamical systems. I am particularly interested in tensor-based reduced-order modeling, nonlinear optimization, and uncertainty quantification.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+## Research Interests
+
+- Numerical analysis and scientific computing
+- Nonlinear optimization
+- Deterministic and Bayesian inverse problems
+- Tensor-based reduced-order modeling
+- Uncertainty quantification
+
+## Current Research
+
+My doctoral research involves the development of tensor reduced-order modeling (TROM) frameworks for optimization-based inverse problems. Currently, I am extending this methodology to full waveform inversion and Bayesian uncertainty quantification.
+
+## Selected Preprint
+
+**Tensor-Based Reduced-Order Modeling for Optimization-Based Inverse Problems**
+
+Sahidul Islam, Andreas Mang, and Maxim Olshanskii (2026).
+
+[arXiv](https://arxiv.org/abs/2607.12613) | [PDF](https://arxiv.org/pdf/2607.12613)
