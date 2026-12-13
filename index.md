@@ -1,5 +1,5 @@
-
 ---
+
 layout: about
 title: about
 permalink: /
@@ -9,10 +9,10 @@ selected_papers: false
 social: false
 
 announcements:
-  enabled: false
+enabled: false
 
 latest_posts:
-  enabled: false
+enabled: false
 ---
 
 I am a Ph.D. student in Mathematics at the [University of Houston](https://www.uh.edu/), working under the supervision of Professor Maxim Olshanskii. I am also an Assistant Professor in the Department of Mathematics at Jahangirnagar University, Bangladesh, currently on study leave.
