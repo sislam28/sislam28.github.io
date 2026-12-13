@@ -22,15 +22,15 @@ nonlinear least-squares problem:
 
 $$
 \min_{\boldsymbol{\alpha}\in\mathcal{A}}
-\left\{
+\left[
 \frac{1}{2}
-\|\widehat{f}(\boldsymbol{\alpha})
--\boldsymbol{y}_{\mathrm{obs}}\|_2^2
+\lVert \widehat{f}(\boldsymbol{\alpha})
+-\boldsymbol{y}_{\mathrm{obs}}\rVert_2^2
 +
 \frac{\lambda}{2}
-\|\boldsymbol{\alpha}
--\boldsymbol{\alpha}_{\mathrm{ref}}\|_2^2
-\right\}.
+\lVert\boldsymbol{\alpha}
+-\boldsymbol{\alpha}_{\mathrm{ref}}\rVert_2^2
+\right].
 $$
 
 Here, $\widehat{f}$ denotes the tensor-based approximation
