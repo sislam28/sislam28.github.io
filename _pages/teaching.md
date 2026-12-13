@@ -1,15 +1,30 @@
 ---
 layout: page
-permalink: /teaching/
 title: Teaching
-description: Course materials, schedules, and resources for classes taught.
+permalink: /teaching/
 nav: true
 nav_order: 3
-calendar: true
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## University of Houston, USA
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+**Graduate Teaching Assistant**  
+Department of Mathematics  
+2023–Present
 
-{% include courses.liquid %}
+## Jahangirnagar University, Bangladesh
+
+**Assistant Professor**  
+Department of Mathematics  
+June 2022–Present  
+*On study leave since August 2023.*
+
+**Lecturer**  
+Department of Mathematics  
+August 2019–June 2022
+
+## International University of Business Agriculture and Technology (IUBAT), Bangladesh
+
+**Lecturer**  
+College of Arts and Sciences  
+June 2018–August 2019
