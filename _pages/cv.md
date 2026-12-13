@@ -1,12 +1,16 @@
 ---
-layout: cv
-permalink: /cv/
+layout: page
 title: CV
+permalink: /cv/
 nav: true
 nav_order: 4
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
 ---
+
+[Download Curriculum Vitae (PDF)](/assets/pdf/Sahidul_Islam_CV.pdf)
+
+<iframe
+  src="/assets/pdf/Sahidul_Islam_CV.pdf"
+  width="100%"
+  height="1000px"
+  style="border: none;">
+</iframe>
